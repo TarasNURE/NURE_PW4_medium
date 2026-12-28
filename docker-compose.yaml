@@ -4,7 +4,7 @@
     environment:
       GITEA__security__ALLOWED_HOST_LIST: private
       GITEA__webhook__ALLOWED_HOST_LIST: private
-      GITEA__server__ROOT_URL: http://localhost:3000/
+      GITEA__server__ROOT_URL: http://gitea:3000/
       GITEA__database__DB_TYPE: sqlite3
     ports:
       - "127.0.0.1:3000:3000"
@@ -21,5 +21,6 @@
 volumes:
   gitea-data:
   jenkins-data:
+
 
 
