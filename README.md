@@ -21,3 +21,5 @@ docker run --rm -p 8000:8000 nure-iris-api
 GitHub Actions запускає збірку Docker-образу та тести за подією pull request. Для локального CI використовуються Gitea, Jenkins та Jenkinsfile; запуск налаштовується через webhook pull request.
 
 Gitea і Jenkins запускаються командою `docker compose up -d --build` та доступні за адресами http://localhost:3000 і http://localhost:8081 відповідно. Доступ Jenkins до Docker socket передбачено лише для локального навчального стенда.
+
+Example prediction: setosa.
