@@ -25,3 +25,5 @@ Gitea і Jenkins запускаються командою `docker compose up -d
 Example prediction: setosa.
 
 CI verification.
+
+Webhook CI test.
