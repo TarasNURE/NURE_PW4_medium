@@ -1,0 +1,22 @@
+services:
+  gitea:
+    image: gitea/gitea:latest
+    environment:
+      GITEA__webhook__ALLOWED_HOST_LIST: jenkins
+      GITEA__server__ROOT_URL: http://localhost:3000/
+      GITEA__database__DB_TYPE: sqlite3
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - gitea-data:/data
+  jenkins:
+    build: ./jenkins
+    user: root
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - jenkins-data:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+volumes:
+  gitea-data:
+  jenkins-data:

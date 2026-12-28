@@ -1,0 +1,7 @@
+.git
+.github
+jenkins
+__pycache__
+.venv
+model.json
+.env
